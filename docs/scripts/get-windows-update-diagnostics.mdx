@@ -1,0 +1,70 @@
+---
+id: get-windows-update-diagnostics
+title: Find Windows Update errors with PowerShell
+sidebar_label: Windows Update diagnostics
+description: Generate a readable Windows Update log, search for connection errors and check recent events with copyable PowerShell commands.
+slug: /scripts/get-windows-update-diagnostics
+tags: [scripts, powershell, windows, troubleshooting]
+---
+
+import ScriptViewer from '@site/src/components/ScriptViewer';
+import diagnosticScript from '@site/static/scripts/get-windows-update-diagnostics.ps1';
+
+Windows Update refusing to cooperate? Before resetting anything, it helps to see what Windows is actually reporting. These commands collect a readable log, highlight useful clues and show recent update events so you have somewhere sensible to start.
+
+## Before you start
+
+Open **Windows PowerShell** using **Run as administrator**, on the affected Windows computer. If possible, reproduce the update failure first and note the time. That makes it much easier to match the error to the right log entries.
+
+The commands read diagnostics and write a log file. They don't restart services, clear update caches or change your network settings. Generating the log again can replace an existing `WindowsUpdate.log` at the chosen location, so save a copy first if you need to keep it.
+
+## 1. Create a readable Windows Update log
+
+```powershell
+Get-WindowsUpdateLog -LogPath "$env:USERPROFILE\Desktop\WindowsUpdate.log"
+```
+
+This combines Windows Update's diagnostic traces into a readable file on your Desktop. Give it a moment to finish before running the search below. The generated file is a snapshot: rerun the command after another update attempt to capture newer activity. Microsoft explains the conversion in its [Get-WindowsUpdateLog reference](https://learn.microsoft.com/en-us/powershell/module/windowsupdate/get-windowsupdatelog).
+
+**Using OneDrive for your Desktop?** The commands above and below assume your Desktop is inside your user profile. If it has been redirected, use the downloadable script further down: it resolves your Windows Desktop location automatically.
+
+## 2. Look for error and connection clues
+
+```powershell
+Select-String -Path "$env:USERPROFILE\Desktop\WindowsUpdate.log" -Pattern 'error|failed|0x80072|proxy|connection' -Context 2,3
+```
+
+This displays matching lines with two lines before and three after each match. The surrounding text often tells you more than the error code on its own.
+
+Start with entries around the time of the failed update. Words such as `proxy` or `connection` are search clues, not proof that your network is at fault. Likewise, a matching error may belong to an older attempt that later succeeded. Keep the timestamp, full error code and nearby message together when investigating.
+
+## 3. Check recent Windows Update events
+
+```powershell
+Get-WinEvent -LogName 'Microsoft-Windows-WindowsUpdateClient/Operational' -MaxEvents 100 |
+    Format-List TimeCreated, Id, LevelDisplayName, Message
+```
+
+This shows the latest 100 events in that channel, newest first. Compare their timestamps and messages with the log search results. If the channel is unavailable or has no events, that alone doesn't mean Windows Update is working correctly. See Microsoft's [Get-WinEvent reference](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent).
+
+## Prefer one reusable script?
+
+Copy or download the script below to run the same checks together. It uses your actual Desktop folder, including a redirected OneDrive Desktop, and still attempts the event check if log generation fails.
+
+<ScriptViewer script={diagnosticScript} filename="get-windows-update-diagnostics.ps1" language="powershell" details="Windows PowerShell · Run as administrator · Diagnostic log collection" />
+
+Save the file, open Windows PowerShell as administrator, change to its download folder and run:
+
+```powershell
+.\get-windows-update-diagnostics.ps1
+```
+
+If your organisation restricts script execution, follow its approved process. You can also use the individual commands above where permitted; there's no need to change execution policy for this guide.
+
+## What to share when asking for help
+
+Include the Windows version, the update or KB number, the time of the failure, and the relevant error lines with their surrounding context. Add any matching event IDs and messages. Check for usernames, internal server names and other private details before sharing the output.
+
+If no lines match, broaden your search around the failure time or open `WindowsUpdate.log` in a text editor. No matches simply means those search terms weren't found; it isn't a clean bill of health.
+
+Once you understand the failure, you can choose the right next step. If an update-component reset is appropriate, our [Reset Windows Update guide](/kb/scripts/reset-windows-update) explains what that script changes before you run it.
