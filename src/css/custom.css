@@ -168,3 +168,11 @@ code {
     transition: none !important;
   }
 }
+
+/* Search: soften the default yellow match highlight so it fits the theme */
+[data-theme='dark'] mark {
+  background-color: rgba(34, 211, 238, 0.22);
+  color: inherit;
+  border-radius: 3px;
+  padding: 0 2px;
+}

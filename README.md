@@ -20,6 +20,11 @@ The tool lives at `/tools/m365-lookup`. The page is `src/pages/tools/m365-lookup
 - `npm start` shows the page but the lookup itself needs the Function. To test it locally run `npm run pages:dev` and open the address it prints (usually http://localhost:8788).
 - Recommended after launch: in Cloudflare add a free **Rate limiting rule** for the path `/api/m365-lookup` (for example 20 requests per minute per IP) so nobody can abuse it.
 
+## Search and social image
+
+- Site search uses `@easyops-cn/docusaurus-search-local` (configured under `themes` in `docusaurus.config.js`). The index is built during `npm run build`, so search only works in a production build or `npm run serve`, not in `npm start`.
+- The share image for LinkedIn, Teams and X is `static/img/social-card.png` (1200×630). Its source is `templates/social-card.html`; the re-render command is in that file.
+
 ## Write a new article
 
 1. Copy `templates/article-template.md` into `docs/microsoft/`, `docs/vmware/` or `docs/networking/`.
@@ -55,4 +60,3 @@ SEO tip: use the exact error message as the title, and write a one-sentence `des
 
 - Submit `https://wiseowltechnologies.com/sitemap.xml` to Google Search Console and Bing Webmaster Tools.
 - Update the contact details in `docs/about.md`.
-- Optional local search: `npm install @easyops-cn/docusaurus-search-local`, then add it under `themes` in `docusaurus.config.js` following that plugin's README.

@@ -12,9 +12,9 @@ This is the Wise Owl Technologies knowledge base: short, practical articles that
 
 ## What you'll find here
 
-- **[Microsoft](/kb/category/microsoft)**: Windows Server, Active Directory, Microsoft 365 and Azure.
-- **[VMware](/kb/category/vmware)**: ESXi and vCenter troubleshooting.
-- **[Networking](/kb/category/networking)**: DNS, DHCP and connectivity.
+- **[Microsoft](/kb/category/microsoft)**: Windows Server, Active Directory, Microsoft 365 and Exchange Online.
+- **[VMware](/kb/category/vmware)**: ESXi host troubleshooting.
+- **[Networking](/kb/category/networking)**: DNS and connectivity.
 
 ## How articles are written
 

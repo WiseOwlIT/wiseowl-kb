@@ -26,6 +26,10 @@ The pattern that points to this problem:
 - `dcdiag` fails the **Connectivity** test with `DsBindWithSpnEx ... error 5`.
 - Logging on directly at a DC console as that account fails the same way.
 
+:::note
+This article covers an unusual case where one account is blocked. If error 5 affects several admins, or you haven't checked elevation, group membership, time and DNS yet, start with [Fix repadmin "Access is denied" (error 5)](./repadmin-access-denied.md).
+:::
+
 ## What to rule out first
 
 Work through the usual causes. In this case every one of them checked out fine, which is the clue that the problem is somewhere else.

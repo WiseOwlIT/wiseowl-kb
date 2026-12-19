@@ -24,6 +24,10 @@ DsBindWithCred to <DC name> failed with status 5 (0x5): Access is denied.
 3. **Time skew** between your machine and the domain controller breaks Kerberos authentication.
 4. Name resolution or SPN problems cause the connection to fall back to a different authentication method.
 
+:::tip Only one admin account affected?
+If a single administrator gets error 5 against every writable domain controller while other admins with the same groups are fine, and the usual checks below all pass, see [Fix repadmin "Access is denied" for a single admin account](./Fix-repadmin-RPC-Access-is-denied-for-admin-accounts.md). That article covers RPC filters that block one account.
+:::
+
 ## Resolution
 
 ### 1. Run elevated

@@ -11,25 +11,25 @@ const categories = [
     title: 'Microsoft',
     icon: '🪟',
     to: '/kb/category/microsoft',
-    text: 'Windows Server, Active Directory, Microsoft 365 and Azure fixes and walkthroughs.',
+    text: 'Windows Server, Active Directory, Microsoft 365 and Exchange Online fixes and walkthroughs.',
   },
   {
     title: 'VMware',
     icon: '🖥️',
     to: '/kb/category/vmware',
-    text: 'ESXi, vCenter and virtualization troubleshooting from real environments.',
+    text: 'ESXi host troubleshooting, from storage checks to management agents.',
   },
   {
     title: 'Networking',
     icon: '🌐',
     to: '/kb/category/networking',
-    text: 'DNS, DHCP, routing and connectivity problems, explained step by step.',
+    text: 'DNS and connectivity problems, explained step by step.',
   },
 ];
 
 const pillars = [
   {num: '01', title: 'Symptoms first', text: 'Exact error text so you can match your problem fast.'},
-  {num: '02', title: 'Tested steps', text: 'Copy-and-paste commands with the reasoning behind them.'},
+  {num: '02', title: 'Clear steps', text: 'Copy-and-paste commands with the reasoning behind them and a way to verify the result.'},
   {num: '03', title: 'Free for all', text: 'Open knowledge, shared to help the IT community.'},
 ];
 
@@ -122,7 +122,7 @@ function Mission() {
         <div className={styles.sectionKicker}>Mission</div>
         <h2 className={styles.sectionTitle}>Sharing what works</h2>
         <p className={styles.missionText}>
-          Every article here comes from hands-on IT work: clear symptoms, tested steps and the
+          Every article here comes from hands-on IT work: clear symptoms, practical steps and the
           reasoning behind each fix. Written to help the IT community learn faster and
           troubleshoot with confidence.
         </p>
