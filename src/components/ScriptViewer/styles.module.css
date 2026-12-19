@@ -4,3 +4,7 @@
 .actions { display: flex; flex-wrap: wrap; gap: .6rem; flex-shrink: 0; }
 .status { margin: .75rem 0; font-size: .9rem; }
 @media (max-width: 700px) { .toolbar { align-items: flex-start; flex-direction: column; } .toolbar strong { overflow-wrap: anywhere; } }
+.hash { margin: .75rem 0 0; padding: .65rem 1rem; border: 1px solid var(--wo-card-border); border-radius: 10px; font-size: .85rem; }
+.hash summary { cursor: pointer; }
+.hash p { margin: .6rem 0 0; }
+.hashValue { overflow-wrap: anywhere; word-break: break-all; }

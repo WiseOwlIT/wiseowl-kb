@@ -23,13 +23,8 @@ const config = {
     locales: ['en'],
   },
 
-  headTags: [
-    {tagName: 'link', attributes: {rel: 'preconnect', href: 'https://fonts.googleapis.com'}},
-    {tagName: 'link', attributes: {rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: 'anonymous'}},
-  ],
-  stylesheets: [
-    'https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap',
-  ],
+  // Fonts are self-hosted (see src/clientModules/fonts.js) so the CSP can stay same-origin.
+  clientModules: ['./src/clientModules/fonts.js'],
 
   themes: [
     [
@@ -49,6 +44,8 @@ const config = {
   ],
 
   plugins: [
+    // SHA-256 hashes for script downloads, and inline-script hashes for the CSP in _headers.
+    './plugins/security-build.js',
     function scriptSourcePlugin() {
       return {
         name: 'script-source',

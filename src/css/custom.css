@@ -88,7 +88,8 @@
 article h1,
 .markdown > h1 {
   letter-spacing: -0.02em;
-  background: linear-gradient(90deg, var(--ifm-heading-color), var(--wo-cyan));
+  /* Infima sets --ifm-heading-color to "inherit", which is not a valid gradient colour, so use the base text colour. */
+  background: linear-gradient(90deg, var(--ifm-font-color-base), var(--wo-cyan));
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;

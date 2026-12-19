@@ -1,8 +1,16 @@
+# Content-Security-Policy notes
+# - The inline-script-hashes placeholder in script-src is replaced at build time by plugins/security-build.js
+#   with the SHA-256 hashes of Docusaurus' inline theme script. Do not remove it.
+# - static.cloudflareinsights.com / cloudflareinsights.com: Cloudflare Web Analytics beacon.
+# - style-src needs 'unsafe-inline' because React and the code highlighter set style attributes.
+# - Keep the whole header on one line: Cloudflare Pages ignores lines over 2,000 characters.
 /*
   X-Content-Type-Options: nosniff
   Strict-Transport-Security: max-age=15552000
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' __INLINE_SCRIPT_HASHES__ https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; frame-src 'self'; frame-ancestors 'self'; worker-src 'self'; manifest-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests
 
 /assets/*
   Cache-Control: public, max-age=31536000, immutable

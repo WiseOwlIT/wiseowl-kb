@@ -23,6 +23,18 @@ Each article explains when the script is useful, what it changes and any permiss
 
 Take a moment to read the guidance first. Scripts run with your account’s permissions, and some make system changes. For a work-managed device, follow your organisation’s change process and try the script in a suitable test environment where possible.
 
+## Check a download before you run it
+
+Each script article shows the file's SHA-256 hash under the download button. After downloading, open PowerShell in the folder where you saved the file and run:
+
+```powershell
+(Get-FileHash .\get-disk-space-report.ps1 -Algorithm SHA256).Hash
+```
+
+Replace the file name with the one you downloaded. `Get-FileHash` reads the file and prints its hash without changing or running it. If the result matches the value in the article, the file is the one published on this site. If it doesn't, delete it and download it again. A hash only shows the file arrived intact, so it's still worth reading the code before you run it.
+
+All the hashes are also listed in [SHA256SUMS.txt](pathname:///scripts/SHA256SUMS.txt), which is generated each time the site is built.
+
 ## Available scripts
 
 ### [Windows Update diagnostics](/kb/scripts/get-windows-update-diagnostics)
