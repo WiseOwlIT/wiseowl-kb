@@ -120,6 +120,7 @@ const config = {
                ],
              },
           {to: '/kb/scripts', label: 'Scripts', position: 'left'},
+          {to: '/kb/threat-watch', label: 'Threat Watch', position: 'left'},
           {to: '/blog', label: 'Blog', position: 'left'},
           {to: '/kb/about', label: 'About', position: 'left'},
         ],
@@ -146,6 +147,7 @@ const config = {
           {
             title: 'More',
             items: [
+              {label: 'Threat Watch', to: '/kb/threat-watch'},
               {label: 'Blog', to: '/blog'},
               {label: 'About', to: '/kb/about'},
               {label: 'RSS', href: 'https://wiseowltechnologies.com/blog/rss.xml'},

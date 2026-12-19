@@ -1,0 +1,421 @@
+---
+id: australia-2026-12-04-to-19
+title: Australian cyber incidents, 4 to 19 December 2026
+sidebar_label: 4 to 19 December 2026
+description: A sourced timeline of the December 2026 wave of Australian data breaches and the actively exploited Microsoft IIS and .NET Framework vulnerabilities.
+tags: [security, australia, incidents, iis, data-breach]
+---
+
+import {Timeline, TimelineEntry} from '@site/src/components/Timeline';
+
+The first half of December 2026 brought an unusually large run of cyber incidents in Australia. Supermarkets, hospitals, banks, universities and government departments all disclosed breaches within a fortnight, and ASD warned that a critical Microsoft web server flaw was being used against Australian organisations.
+
+This timeline covers public disclosures from 4 to 19 December 2026. It is a selection, not a complete list: we've prioritised incidents with a public statement and a clear source. **Last updated: 19 December 2026.**
+
+:::note What we know about who is behind it
+No government agency or affected organisation has publicly attributed these incidents to a single group or country. On 10 December the Prime Minister said there was no indication yet of a foreign state actor, and the Treasurer described the attacks as coming from "a range of different actors". We haven't added any attribution beyond those statements.
+:::
+
+## Timeline
+
+<Timeline>
+
+<TimelineEntry
+  date="4 Dec 2026"
+  title="Woolworths: customer database accessed"
+  status="confirmed"
+  sources={[
+    {label: 'ABC News, 11 Dec', href: 'https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198'},
+    {label: 'New York Times, 9 Dec', href: 'https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html'},
+  ]}>
+
+Woolworths said data relating to about 14 million customers was accessed, including full names, dates of birth, home addresses, email addresses, phone numbers and Everyday Rewards card numbers.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="4 Dec 2026"
+  title="Regis Healthcare: investigating a cyber security incident"
+  status="confirmed"
+  sources={[
+    {label: 'ASX announcement via Market Index', href: 'https://www.marketindex.com.au/asx/reg/announcements/regis-investigating-cyber-security-incident-3A708329'},
+  ]}>
+
+The aged care provider told the ASX it was investigating an incident involving employee, resident and visitor information.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="4 Dec 2026"
+  title="Village Roadshow Theme Parks and SEA LIFE: ticketing provider breach"
+  status="confirmed"
+  sources={[
+    {label: 'AusLeisure', href: 'https://www.ausleisure.com.au/news/village-roadshow-theme-parks-confirms-customer-data-exposure-in-accesso-cyber-security-incident'},
+  ]}>
+
+Customer data was exposed through the third-party ticketing provider accesso, with the unauthorised access reported as occurring between 14 and 22 November.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="5 Dec 2026"
+  title="PetSure: customer details exposed"
+  status="confirmed"
+  sources={[{label: 'PetSure statement', href: 'https://petsure.com.au/petsure-cyber-incident/'}]}>
+
+The pet insurance provider said customer details were exposed in a small number of cases.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="6 Dec 2026"
+  title="Estia Health: extortion group claims files"
+  status="claimed"
+  sources={[
+    {label: 'Cyber Daily, 8 Dec', href: 'https://www.cyberdaily.au/security/14553-exclusive-estia-health-regis-healthcare-investigating-data-breaches-as-cyber-extortionist-lists-8-aussie-healthcare-providers'},
+  ]}>
+
+A cyber extortion group listed Estia Health and claimed about 15,000 files. Estia said it was investigating. The file count is the group's claim and hadn't been confirmed by the company.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="8 Dec 2026"
+  title="Australia Post: customer and worker data accessed"
+  status="confirmed"
+  sources={[
+    {label: 'ABC News, 8 Dec', href: 'https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284'},
+    {label: 'ABC News, 11 Dec', href: 'https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198'},
+  ]}>
+
+Australia Post said an attack identified on 4 December may have exposed names, addresses and contact details of more than 5 million Australians, along with employment details such as salary and superannuation for past and current workers. It said the attack was contained and began notifying people by email.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="8 Dec 2026"
+  title="Woolworths: website and Everyday Rewards shut down"
+  status="disruption"
+  sources={[
+    {label: 'ABC News, 8 Dec', href: 'https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488'},
+    {label: 'Al Jazeera, 16 Dec', href: 'https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards'},
+  ]}>
+
+After what it called a further cyber security incident, Woolworths took its online store and Everyday Rewards offline. Supply problems followed in several states, and by 16 December the company said online shopping would not resume until 2027.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="8 Dec 2026"
+  title="Megaport: Latitude.sh hosting breach"
+  status="confirmed"
+  sources={[
+    {label: 'BleepingComputer', href: 'https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/'},
+  ]}>
+
+Megaport's bare-metal hosting business Latitude.sh reported service disruption and unauthorised access to about 20 customers' servers.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="9 Dec 2026"
+  title="NAB: denial-of-service attack"
+  status="disruption"
+  sources={[
+    {label: 'ABC News, 11 Dec', href: 'https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198'},
+    {label: 'AFR live coverage', href: 'https://www.afr.com/politics/federal/australia-news-live-updates-cyberattacks-sweep-big-four-banks-state-health-services-20261210-p61l8r'},
+  ]}>
+
+A distributed denial-of-service (DDoS) attack disrupted NAB's internet and mobile banking. No customer data was reported as taken.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="9 Dec 2026"
+  title="Regional Australia Bank: member data may have been accessed"
+  status="confirmed"
+  sources={[
+    {label: 'New England Times', href: 'https://www.netimes.com.au/2026/12/11/regional-australia-bank-the-latest-to-be-targeted-in-wave-of-cyber-security-incidents/'},
+  ]}>
+
+The customer-owned bank said contact, account and transaction details may have been accessed. It began contacting members on 15 December.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="9 Dec 2026"
+  title="4WD Supacentre: customer and card payment details"
+  status="confirmed"
+  sources={[
+    {label: 'Nine', href: 'https://www.nine.com.au/business-news/4wd-supacentre-camping-retailer-customer-payment-details-exposed-in-hack-20261210-p61lav.html'},
+    {label: '4WD Supacentre announcements', href: 'https://www.4wdsupacentre.com.au/pages/announcements'},
+  ]}>
+
+The camping retailer reported unauthorised access between 30 November and 9 December that may have exposed customer details and card payment information.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="9 Dec 2026"
+  title="4Cyte Pathology: incident acknowledged, data claimed"
+  status="claimed"
+  sources={[
+    {label: 'Cyber Daily', href: 'https://www.cyberdaily.au/security/14556-exclusive-4cyte-pathology-investigating-data-breach-hacker-claims-lab-data-exposed'},
+  ]}>
+
+4Cyte acknowledged it was investigating an incident. A ransomware group claims to hold patient and lab data, which the company hadn't confirmed.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="9 Dec 2026"
+  title="Queensland Department of Justice: documents accessed after phishing"
+  status="confirmed"
+  sources={[
+    {label: 'Queensland Department of Justice', href: 'https://www.justice.qld.gov.au/about-us/privacy/cyber-security-incident'},
+  ]}>
+
+An external party gained access to more than 11,000 documents on a limited number of departmental sites after a phishing scam. Affected records include some criminal matters heard at Beenleigh Magistrates Court and Office of Liquor and Gaming Regulation information. The department says the incident is not related to the Microsoft vulnerabilities below.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="10 Dec 2026"
+  title="ASD alert: Microsoft .NET Framework flaw exploited in Australia"
+  status="advisory"
+  sources={[
+    {label: 'ASD alert', href: 'https://www.cyber.gov.au/alert/active-exploitation-vulnerability-microsoft-internet-information-services'},
+    {label: 'iTWire, 10 Dec', href: 'https://itwire.com/business-it-news/security/asds-acsc-the-patch-now-people-has-issued-a-new-statement-as-hackers-hit-australian-net-servers'},
+  ]}>
+
+ASD's ACSC warned of active exploitation of Australian organisations through CVE-2026-142748, nicknamed "NemesIIS": an unauthenticated remote code execution flaw in ASP.NET on .NET Framework, served by IIS (CVSS 9.8). ASD noted that patching will not fix a system that is already compromised, and recommended reviewing logs on vulnerable servers. .NET 5 and later, .NET Core and ASP.NET Core are not affected.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="10 Dec 2026"
+  title="Bunnings: customer and supplier records accessed"
+  status="confirmed"
+  sources={[
+    {label: 'ABC News, 11 Dec', href: 'https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198'},
+    {label: 'Yahoo Finance', href: 'https://au.finance.yahoo.com/news/bunnings-reveals-cyber-attack-to-asx-in-latest-aussie-company-targeted-remain-alert-084821768.html'},
+  ]}>
+
+Wesfarmers told the ASX that a third party accessed a Bunnings database of up to 70,000 records containing names, email addresses and some phone numbers. Bunnings said the breach was contained and the vulnerability remediated, without saying which vulnerability.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="10 Dec 2026"
+  title="Boost Juice: loyalty program provider breach"
+  status="confirmed"
+  sources={[
+    {label: 'ABC News, 11 Dec', href: 'https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198'},
+  ]}>
+
+About 15,000 records were accessed at a third-party provider supporting the Vibe loyalty program, including names, birthdays, gender, phone numbers, emails, postcodes and states.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="10 Dec 2026"
+  title="Federal government: no sign of a foreign state actor"
+  status="government"
+  sources={[
+    {label: 'The Guardian live coverage, 10 Dec', href: 'https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks'},
+  ]}>
+
+Regulators and ASD briefed financial firms. The Prime Minister said there was no indication of a foreign state actor, and Cyber Security Minister Tony Burke said Australians were in a "new era" of cyber attacks.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="11 Dec 2026"
+  title="Attorney-General's Department: Family Dispute Resolution register"
+  status="confirmed"
+  sources={[
+    {label: 'ABC News, 11 Dec', href: 'https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198'},
+    {label: 'SBS News', href: 'https://www.sbs.com.au/news/article/attorney-generals-department-hit-by-cyber-attack-prompting-warning-over-personal-details/8u1s93vd0'},
+  ]}>
+
+The department confirmed personal information of practitioners on the Family Dispute Resolution register was exposed, including names, gender, contact details, residential addresses and dates of birth. It said the incident was contained.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="11 Dec 2026"
+  title="ASD and Microsoft: more IIS flaws, rotate machine keys"
+  status="advisory"
+  sources={[
+    {label: 'The Hacker News, 15 Dec', href: 'https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html'},
+    {label: 'New York Times, 11 Dec', href: 'https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html'},
+  ]}>
+
+ASD widened its warning to three Microsoft web server vulnerabilities, one of which is being used against Australian organisations, and urged organisations to patch all three and rotate ASP.NET machine keys. Microsoft published guidance the same day noting a tool called ARTEX in many attacks on the first flaw. CVE-2026-105519, a separate critical IIS flaw, is also reported as actively exploited.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="11 Dec 2026"
+  title="David Jones: customer data accessed"
+  status="confirmed"
+  sources={[
+    {label: 'David Jones press release (PDF)', href: 'https://res.cloudinary.com/david-jones/image/upload/v1796973621/Contentful/SS26/Media/David_Jones_Press_Release_Cyber_Incident.pdf'},
+  ]}>
+
+David Jones said customer data was accessed and suspended in-store redemption of emailed vouchers.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="11 Dec 2026"
+  title="Virgin Australia: staff records at a third party"
+  status="confirmed"
+  sources={[
+    {label: 'AFR, 11 Dec', href: 'https://www.afr.com/companies/financial-services/corporate-australia-scrambles-to-defend-itself-amid-cyberattacks-20261211-p61lnp'},
+  ]}>
+
+Staff employment records held by a third party were accessed. Virgin said its own systems and customer data were not affected.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="12 Dec 2026"
+  title="Tasmanian Government: internal IT system targeted"
+  status="confirmed"
+  sources={[
+    {label: 'ABC News, 12 Dec', href: 'https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074'},
+  ]}>
+
+A minister said an internal government IT system was targeted. The government said no personal data was compromised.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="13 Dec 2026"
+  title="Monash IVF: stolen data published"
+  status="confirmed"
+  sources={[
+    {label: 'Monash IVF statement', href: 'https://www.monashivfgroup.com.au/statement-from-monash-ivf/'},
+  ]}>
+
+Monash IVF said data stolen in its early December incident had been published online by cybercriminals. It had earlier obtained an interim injunction from the NSW Supreme Court, and on 18 December said an injunction had been granted to prevent further access, publication and distribution. Clinics and treatment continue as scheduled.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="14 Dec 2026"
+  title="Origin Energy: unauthorised access at 1Bill"
+  status="confirmed"
+  sources={[
+    {label: 'ASX announcement (PDF)', href: 'https://announcements.asx.com.au/asxpdf/20261214/pdf/077szg01ttlq1v.pdf'},
+    {label: 'Insurance Business', href: 'https://www.insurancebusinessmag.com/au/news/cyber/origins-1bill-probes-customer-systems-breach-601042.aspx'},
+  ]}>
+
+Origin's subsidiary 1Bill found unauthorised access to customer systems through its own security testing and took those systems offline as a precaution. The number of customers and types of data affected were still being investigated.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="15 Dec 2026"
+  title="TAFE NSW: student and staff details accessed"
+  status="confirmed"
+  sources={[
+    {label: 'Cyber Daily', href: 'https://www.cyberdaily.au/security/14598-tafe-nsw-says-student-and-staff-data-breached-in-cyber-security-incident'},
+    {label: 'CyberDelegate', href: 'https://www.cyberdelegate.com/cyber-incidents-hit-tafe-nsw-police-and-legal-aid-services/'},
+  ]}>
+
+Email addresses and TAFE user IDs of about 1,600 students and staff were accessed. The minister said there was no evidence at that time that other information was taken.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="15 Dec 2026"
+  title="Legal Aid NSW: major incident declared"
+  status="confirmed"
+  sources={[
+    {label: "Lawyers Weekly", href: 'https://www.lawyersweekly.com.au/corporate-counsel/45740-fears-of-worst-case-scenario-after-legal-aid-nsw-hack'},
+    {label: 'CyberDelegate', href: 'https://www.cyberdelegate.com/cyber-incidents-hit-tafe-nsw-police-and-legal-aid-services/'},
+  ]}>
+
+The NSW Government declared the Legal Aid NSW incident a major incident and police are investigating. What data was accessed hadn't been publicly confirmed when we wrote this.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="15 Dec 2026"
+  title="NSW Police: third-party website service"
+  status="confirmed"
+  sources={[
+    {label: 'iTnews', href: 'https://www.itnews.com.au/news/nsw-act-police-take-online-reporting-services-offline-631172'},
+    {label: 'CyberDelegate', href: 'https://www.cyberdelegate.com/cyber-incidents-hit-tafe-nsw-police-and-legal-aid-services/'},
+  ]}>
+
+A third-party provider used for insurance-related forms on the police website was breached, and police took online services offline as a precaution. Police said detectives were working with the provider.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="15 Dec 2026"
+  title="Self-spreading worm targets vulnerable IIS servers"
+  status="advisory"
+  sources={[
+    {label: 'The Hacker News, 15 Dec', href: 'https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html'},
+  ]}>
+
+Researchers reported a worm that scans for internet-facing IIS servers, exploits CVE-2026-142748, creates SYSTEM scheduled tasks named `WinDefUpd` and `WinDefUpdBoot`, and tries to add Microsoft Defender exclusions. Australia is on its list of preferred target countries.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="16 Dec 2026"
+  title="KMD Brands: online reviews provider compromised"
+  status="confirmed"
+  sources={[
+    {label: 'Capital Brief, 16 Dec', href: 'https://www.capitalbrief.com/briefing/rip-curl-owner-kmd-brands-flags-customer-data-breach-2e7b78a6-e446-4337-b2c2-d73d399c8d38/'},
+  ]}>
+
+The owner of Kathmandu, Rip Curl and Oboz told customers its reviews provider, Yotpo, was compromised. Names, phone numbers, emails, postal addresses and order details may have been copied. It said payment details and passwords were not involved.
+
+</TimelineEntry>
+
+<TimelineEntry
+  date="16 Dec 2026"
+  title="National Cabinet to meet on cyber attacks"
+  status="government"
+  sources={[
+    {label: 'Government News, 16 Dec', href: 'https://www.governmentnews.com.au/national-cabinet-to-discuss-cyberattacks/'},
+    {label: 'Al Jazeera, 16 Dec', href: 'https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards'},
+  ]}>
+
+The Prime Minister called a virtual National Cabinet meeting for the following week. He said investigations were focused on "criminal elements" and that the government would legislate Australian AI standards in 2027.
+
+</TimelineEntry>
+
+</Timeline>
+
+## What IT teams can do now
+
+If you run Windows web servers, the IIS and .NET Framework advisories are the most actionable part of this timeline.
+
+1. **Find internet-facing IIS servers running ASP.NET on .NET Framework.** Sites on .NET 5 or later, .NET Core or ASP.NET Core aren't affected by CVE-2026-142748.
+2. **Apply Microsoft's December 2026 updates** for all three vulnerabilities ASD has named, not just the first one.
+3. **Rotate ASP.NET machine keys** after patching, as ASD recommends. If keys were stolen before you patched, they could still be used after it.
+4. **Look for signs of compromise.** Patching doesn't remove an attacker who is already in. Review IIS logs, check for unfamiliar files in web folders, and look for scheduled tasks named `WinDefUpd` or `WinDefUpdBoot` and unexpected Microsoft Defender exclusions.
+5. **Report it.** If you find evidence of compromise, report to [ASD's ACSC](https://www.cyber.gov.au/report-and-recover/report).
+
+This PowerShell lists scheduled tasks matching the names reported for the IIS worm. It only reads task information and changes nothing. Run it in an elevated PowerShell session on each IIS server:
+
+```powershell
+Get-ScheduledTask | Where-Object { $_.TaskName -in 'WinDefUpd', 'WinDefUpdBoot' } |
+    Select-Object TaskName, TaskPath, State, @{Name = 'Actions'; Expression = { $_.Actions.Execute }}
+```
+
+No output means no tasks with those names were found. That's reassuring, but not proof the server is clean, because attackers can use other names. To see current Defender exclusions, run `Get-MpPreference | Select-Object ExclusionPath, ExclusionProcess` and check for anything you don't recognise.
+
+## For everyone else
+
+- If an organisation tells you your details were exposed, follow its advice and contact it only through details you already know, not the links in a message.
+- Expect more convincing scam calls, texts and emails that use leaked details. Treat unexpected requests for payment or codes with suspicion.
+- Turn on multi-factor authentication and use a unique passphrase for each account.
+- [IDCARE](https://www.idcare.org/) offers free support if you're worried about identity misuse.

@@ -1,0 +1,107 @@
+.timeline {
+  list-style: none;
+  margin: 1.5rem 0 2rem;
+  padding: 0 0 0 1.75rem;
+  position: relative;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0.4rem;
+  bottom: 0.4rem;
+  left: 0.55rem;
+  width: 2px;
+  background: linear-gradient(180deg, var(--wo-cyan), var(--wo-violet));
+  opacity: 0.6;
+}
+
+.entry {
+  position: relative;
+  margin: 0 0 1.25rem;
+}
+
+.dot {
+  position: absolute;
+  left: -1.62rem;
+  top: 1.1rem;
+  width: 0.9rem;
+  height: 0.9rem;
+  border-radius: 50%;
+  border: 2px solid var(--ifm-background-color);
+  box-shadow: 0 0 0 2px currentColor;
+  background: currentColor;
+}
+
+.card {
+  background: var(--wo-card-bg);
+  border: 1px solid var(--wo-card-border);
+  border-radius: var(--ifm-global-radius);
+  padding: 0.9rem 1.1rem;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.date {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.badge {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+}
+
+.title {
+  font-size: 1.05rem;
+  margin: 0.2rem 0 0.4rem;
+}
+
+.body > :last-child {
+  margin-bottom: 0;
+}
+
+.sources {
+  font-size: 0.85rem;
+  margin: 0.6rem 0 0;
+  opacity: 0.9;
+}
+
+/* Status colours: chosen to keep 4.5:1 contrast on both light and dark cards. */
+.confirmed { color: #b91c1c; }
+.claimed { color: #b45309; }
+.advisory { color: #0e7490; }
+.disruption { color: #6d28d9; }
+.government { color: #334155; }
+
+[data-theme='dark'] .confirmed { color: #f87171; }
+[data-theme='dark'] .claimed { color: #fbbf24; }
+[data-theme='dark'] .advisory { color: #22d3ee; }
+[data-theme='dark'] .disruption { color: #a78bfa; }
+[data-theme='dark'] .government { color: #cbd5e1; }
+
+@media (max-width: 600px) {
+  .timeline {
+    padding-left: 1.4rem;
+  }
+
+  .timeline::before {
+    left: 0.4rem;
+  }
+
+  .dot {
+    left: -1.3rem;
+  }
+}

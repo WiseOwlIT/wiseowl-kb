@@ -51,6 +51,12 @@ const sidebars = {
       link: {type: 'doc', id: 'scripts/scripts'},
       items: ['scripts/reset-windows-update', 'scripts/get-windows-update-diagnostics', 'scripts/get-disk-space-report', 'scripts/test-m365-relay'],
     },
+    {
+      type: 'category',
+      label: 'Threat Watch',
+      link: {type: 'doc', id: 'threat-watch/threat-watch'},
+      items: ['threat-watch/australia-2026-12-04-to-19'],
+    },
     {type: 'link', label: 'Blog', href: '/blog'},
     'about',
   ],
