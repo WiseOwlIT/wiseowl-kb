@@ -25,6 +25,8 @@ If several people are affected, check **Health → Service health** in the [Micr
 
 The result tells you whether Exchange received, delivered, rejected or deferred the message. Read the event details before choosing a fix.
 
+Prefer PowerShell, or have the message headers? See [Trace an email in Exchange Online with PowerShell](./message-trace-powershell.md), which uses the Message-ID from the [Email Header Analyzer](/tools/email-header-analyzer).
+
 [Microsoft reference: Message trace](https://learn.microsoft.com/en-us/exchange/monitoring/trace-an-email-message/message-trace-modern-eac)
 
 ## Follow the evidence
